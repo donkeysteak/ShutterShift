@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ea658be4dc40e34a90cb69cfe70b168, type: 3}
+  m_Name: Mode_1_Standard
+  m_EditorClassIdentifier: ShutterShift::ShutterShift.GameMode
+  displayName: Standard
+  description: 'The new base rules: 20-click knobs; she shakes 1-2-3 times, screams, then moves a stage.'
+  knobSteps: 20
+  tolerance: 0.3
+  startFocus: 60
+  holdSweep: 0.18
+  approachSpeed: 1
+  stepApproach: 1
+  shakeAt:
+  - 0.33333334
+  - 0.6666667
+  freezeScale: 1
+  missCooldown: 3
+  attackCooldown: 2.5
+  shotDebounce: 0.6

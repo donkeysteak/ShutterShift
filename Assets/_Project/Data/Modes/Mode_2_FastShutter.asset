@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ea658be4dc40e34a90cb69cfe70b168, type: 3}
+  m_Name: Mode_2_FastShutter
+  m_EditorClassIdentifier: ShutterShift::ShutterShift.GameMode
+  displayName: Fast shutter
+  description: She comes 35% faster and freezes are shorter, but the camera recovers fast and the knobs are chunky (12 clicks).
+  knobSteps: 12
+  tolerance: 0.34
+  startFocus: 50
+  holdSweep: 0.18
+  approachSpeed: 1.35
+  stepApproach: 1
+  shakeAt:
+  - 0.33333334
+  - 0.6666667
+  freezeScale: 0.75
+  missCooldown: 1.5
+  attackCooldown: 1.8
+  shotDebounce: 0.3

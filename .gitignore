@@ -1,0 +1,71 @@
+# ---- Unity generated ----
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt
+crashlytics-build.properties
+*.unitypackage
+~UnityDirMonSyncFile~*
+/[Aa]ssets/AssetStoreTools*
+/[Aa]ssets/Plugins/PlasticSCM*
+**/[Aa]ssets/AddressableAssetsData/*/*.bin*
+**/[Aa]ssets/StreamingAssets/aa.meta
+**/[Aa]ssets/StreamingAssets/*/aa/*
+
+# ---- Builds (playable build lives on itch.io) ----
+/[Bb]uild/
+/[Bb]uilds/
+/UnityBuilds/
+/Data/
+*.apk
+*.aab
+*.app
+
+# ---- Third-party audio (not redistributed; see README) ----
+# .meta files are kept so Unity references reconnect when the files are added back
+/Assets/_Project/Audio/**/*.wav
+/Assets/_Project/Audio/**/*.mp3
+/Assets/_Project/Audio/**/*.ogg
+
+# ---- Not part of the game source ----
+/docs/
+/Prototype/
+/shutter_shift_puppets/
+
+# ---- Plastic SCM ----
+/.plastic/
+ignore.conf
+*.private
+*.private.meta
+
+# ---- IDE / OS ----
+.vs/
+.vscode/
+.idea/
+.gradle/
+.consulo/
+ExportedObj/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+.DS_Store*
+Thumbs.db
+Desktop.ini

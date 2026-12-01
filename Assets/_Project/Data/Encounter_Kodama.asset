@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 70e5a1f584cfcc74ea75801ad50bac2c, type: 3}
+  m_Name: Encounter_Kodama
+  m_EditorClassIdentifier: ShutterShift::ShutterShift.EncounterConfig
+  hp: 3
+  stageTime: 25
+  shrink: 0.2
+  stages: 5
+  noticeAt: 0.5
+  warnTexts:
+  - Come play with us.
+  - "Ready or not\u2026"
+  - We can see you.
+  - Don't go home.
+  - Found you.
+  noticeTexts:
+  - "Hee hee\u2026"
+  - Shh. Stay still.
+  - We know where you're hiding.
+  takeoverDuration: 0.9
+  stepApproach: 1
+  stepMoveTime: 0.6
+  shakeAt:
+  - 0.2
+  - 0.4
+  finalShakeSeconds: 3
+  freezeWindow: 8
+  trembleTime: 0.6
+  hitAttackDelay: 0.8
+  lunge: 4
+  lastStageFloor: 1.5
+  attackOnStageChange: 1
+  advanceOnShot: 1
+  missCooldown: 3
+  attackCooldown: 2.5
+  hitVoice: {fileID: 8300000, guid: 6a34efb4bf618964bb9108b29a75eef0, type: 3}
+  appearVoice: {fileID: 8300000, guid: 26277527d1b11914d94119b11d343384, type: 3}

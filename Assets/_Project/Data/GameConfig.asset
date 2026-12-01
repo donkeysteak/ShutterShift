@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d79156ac0500ea04d933e06fcb9a4ee3, type: 3}
+  m_Name: GameConfig
+  m_EditorClassIdentifier: ShutterShift::ShutterShift.GameConfig
+  raiseDuration: 0.3
+  viewfinderZoom: 2.75
+  knobSteps: 20
+  holdDelay: 0.22
+  holdSpeed: 3.6
+  dragGain: 1
+  knobTravelDegrees: 270
+  startFocus: 60
+  tolerance: 0.3
+  maxBlur: 0.022
+  maxDouble: 0.06
+  hitAt: 70
+  criticalAt: 90
+  shotDebounce: 0.6
+  outcomeDuration: 1.05
